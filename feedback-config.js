@@ -1,0 +1,1 @@
+window.NEURO_FEEDBACK_ENDPOINT = "";

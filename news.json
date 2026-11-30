@@ -1,0 +1,120 @@
+{
+  "day": "2026-11-30",
+  "generated": "2026-11-30T18:55:53.731306+03:00",
+  "brief": [
+    "7137582ce07d7867c8bf",
+    "0bb7c26a63fa0d9d2b24",
+    "a64118f68f04d19a028f"
+  ],
+  "mode": "editorial",
+  "items": [
+    {
+      "id": "7137582ce07d7867c8bf",
+      "title": "Дарио Амодей сообщил, что Anthropic отложила обучение модели",
+      "summary": "Глава Anthropic сообщил о решении отложить предварительное обучение одной из будущих моделей. В эссе он предложил требования к оценке рисков и независимому аудиту передовых систем.",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Дарио Амодей",
+      "published": "2026-11-30T15:10:04Z",
+      "category": "people"
+    },
+    {
+      "id": "0bb7c26a63fa0d9d2b24",
+      "title": "AWS представила офисные приложения со встроенными ИИ-агентами",
+      "summary": "Quick Docs, Quick Sheets и Quick Slides позволят работать над материалами вместе с агентами и подключать данные из внешних систем. Предварительный доступ к Docs намечен на декабрь, к Sheets и Slides — на январь 2027 года.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "source": "Amazon Web Services",
+      "published": "2026-11-30T13:47:50Z",
+      "category": "us"
+    },
+    {
+      "id": "a64118f68f04d19a028f",
+      "title": "«Самокат» открыл MCP-сервер для покупок через ИИ-агентов",
+      "summary": "Через совместимого агента можно найти товары, собрать корзину и оформить заказ. Для подключения потребуется авторизация в сервисе.",
+      "url": "https://www.sostav.ru/publication/samokat-zapustil-mcp-server-dlya-oformleniya-zakazov-cherez-ii-agentov-89031.html",
+      "source": "Sostav",
+      "published": "2026-11-30T13:31:00Z",
+      "category": "ru"
+    },
+    {
+      "id": "a5b261eb143af56bd648",
+      "title": "Google добавляет отдельную настройку для обучения ИИ на истории поиска",
+      "summary": "Новая настройка позволяет запретить использование истории поиска, Карт и Shopping для обучения моделей, сохранив саму историю в аккаунте.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google",
+      "published": "2026-11-30T15:00:00Z",
+      "category": "us"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "title": "IBM представила модели Granite Docling V2 для преобразования документов",
+      "summary": "Компактные модели объединяют обработку изображений и текста, чтобы преобразовывать документы в структурированный вид за один проход.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "IBM Granite",
+      "published": "2026-11-30T15:10:01Z",
+      "category": "models"
+    },
+    {
+      "id": "c06c8fd7825ca2f8dbc4",
+      "title": "Яндекс ускорил обновление карты осадков с помощью одной нейросети",
+      "summary": "Команда Яндекс Погоды заменила каскад моделей одной сетью и сообщила о пятикратном ускорении расчёта. Карта показывает ожидаемое движение осадков на ближайшие два часа.",
+      "url": "https://habr.com/ru/companies/yandex/articles/1113172/",
+      "source": "Яндекс",
+      "published": "2026-11-30T08:00:03Z",
+      "category": "ru"
+    },
+    {
+      "id": "9d680006a8d3f83b15b9",
+      "title": "Как ChatGPT подбирает рекламу в разговоре",
+      "summary": "По описанию рекламной системы, сначала сервис оценивает, какие объявления подходят к текущему запросу, а затем учитывает ставки рекламодателей.",
+      "url": "https://www.adexchanger.com/ai/how-openai-decides-which-chatgpt-ads-to-show-you/",
+      "source": "AdExchanger",
+      "published": "2026-11-30T15:48:01Z",
+      "category": "marketing"
+    },
+    {
+      "id": "ea8a86611ef327628f38",
+      "title": "YADRO сравнила четыре китайские платформы для запуска LLM",
+      "summary": "Инженеры протестировали альтернативные ускорители и программные стеки с прикладной точки зрения. Задача теста — понять, где китайское оборудование уже подходит для промышленного инференса.",
+      "url": "https://habr.com/ru/companies/yadro/articles/1113938/",
+      "source": "YADRO",
+      "published": "2026-11-30T12:29:57Z",
+      "category": "china"
+    },
+    {
+      "id": "897d9ca6282abb94b0c5",
+      "title": "Как измерять присутствие медиа в ответах ИИ",
+      "summary": "Sostav разобрал, какие показатели помогают оценить видимость публикаций в ответах ИИ и почему переходы на сайт отражают только часть такой видимости.",
+      "url": "https://www.sostav.ru/publication/ne-tolko-kliki-chem-izmeryat-vidimost-media-v-ii-otvetakh-88923.html",
+      "source": "Sostav",
+      "published": "2026-11-30T13:11:00Z",
+      "category": "marketing"
+    },
+    {
+      "id": "e0a2fc4d7255f5012c23",
+      "title": "Как разработчики 1С подбирали модели для ИИ-агентов",
+      "summary": "На курсе Инфостарта участники сравнивали модели на собственных задачах, проверяли результат в базе 1С и предлагали способы тестирования агентов.",
+      "url": "https://habr.com/ru/companies/infostart/articles/1114058/",
+      "source": "Инфостарт",
+      "published": "2026-11-30T12:32:16Z",
+      "category": "practice"
+    },
+    {
+      "id": "68b663736b3eb5c7243a",
+      "title": "МТС запустила кампанию с Дмитрием Нагиевым",
+      "summary": "Кампания продвигает опцию «Семейная группа». Ролики и объявления размещаются на телевидении, радио и в наружной рекламе.",
+      "url": "https://www.sostav.ru/publication/mts-zapustil-kampaniyu-s-nagievym-v-podderzhku-optsii-semejnaya-gruppa-89008.html",
+      "source": "Sostav",
+      "published": "2026-11-30T08:00:00Z",
+      "category": "people"
+    },
+    {
+      "id": "llama-cpp-b12864",
+      "title": "В llama.cpp исправили размещение контекста для Qwen3-ASR",
+      "summary": "Предварительная сборка b12864 содержит исправление обработки контекста при распознавании речи моделью Qwen3-ASR.",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12864",
+      "source": "llama.cpp · GitHub",
+      "published": "2026-11-30T13:59:16.0000000Z",
+      "category": "practice"
+    }
+  ]
+}
