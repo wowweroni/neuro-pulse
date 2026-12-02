@@ -238,6 +238,7 @@ const feedbackForm = get("feedback-form");
 const feedbackSend = get("feedback-send");
 const feedbackStatus = get("feedback-status");
 const feedbackEndpoint = publicUrl(window.NEURO_FEEDBACK_ENDPOINT);
+const feedbackUsesGoogle = /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(feedbackEndpoint);
 function openFeedback() {
   feedback.open = true;
 }
@@ -248,12 +249,18 @@ function openFeedbackFromHash() {
 addEventListener("hashchange", openFeedbackFromHash);
 openFeedbackFromHash();
 if (feedbackEndpoint.startsWith("https:") && location.protocol === "https:") {
+  if (feedbackUsesGoogle) feedbackForm.action = feedbackEndpoint;
   feedbackSend.disabled = false;
   feedbackStatus.textContent = "Сообщение и контактные данные будут отправлены редакции в Telegram.";
 } else if (feedbackEndpoint && location.protocol === "file:") {
   feedbackStatus.replaceChildren(sourceLink("Открыть форму на сайте", "https://wowweroni.github.io/neuro-pulse/#feedback"));
 }
 feedbackForm.addEventListener("submit", async (event) => {
+  if (feedbackUsesGoogle && !feedbackSend.disabled) {
+    feedbackSend.disabled = true;
+    feedbackStatus.textContent = "Отправляем…";
+    return;
+  }
   event.preventDefault();
   if (feedbackSend.disabled) return;
   feedbackSend.disabled = true;
@@ -281,6 +288,11 @@ feedbackForm.addEventListener("submit", async (event) => {
   } finally {
     feedbackSend.disabled = false;
   }
+});
+addEventListener("pageshow", (event) => {
+  if (!event.persisted || !feedbackUsesGoogle || location.protocol !== "https:") return;
+  feedbackSend.disabled = false;
+  feedbackStatus.textContent = "Сообщение и контактные данные будут отправлены редакции в Telegram.";
 });
 function labelTheme() {
   const dark = document.documentElement.dataset.theme === "dark";
