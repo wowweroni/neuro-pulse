@@ -101,7 +101,8 @@ function itemCard(item) {
   const title = element("h3");
   title.append(sourceLink(item.title, item.url));
   const credit = element("div", "", "credit");
-  const time = element("time", formatStamp.format(new Date(item.published)));
+  const dateFormatter = item.published.length === 10 ? formatDate : formatStamp;
+  const time = element("time", dateFormatter.format(new Date(item.published)));
   time.dateTime = item.published;
   const actions = element("div", "", "card-actions");
   actions.append(sourceLink("К публикации", item.url));
@@ -119,7 +120,8 @@ function renderNews() {
   const terms = query ? query.split(/\s+/) : [];
   const items = edition.items.filter((item) => {
     if (active !== "all" && active !== item.category) return false;
-    const text = normalizeSearch([item.title, item.summary, item.source, categories.get(item.category)].join(" "));
+    const date = formatDate.format(new Date(item.published));
+    const text = normalizeSearch([item.title, item.summary, item.source, categories.get(item.category), date].join(" "));
     return terms.every((term) => text.includes(term));
   });
   get("clear-search").hidden = !search.value;
@@ -243,7 +245,10 @@ async function refresh() {
     const response = await fetch("news.json", {cache:"no-cache"});
     if (!response.ok) return;
     const next = await response.json();
-    if (Array.isArray(next.items) && Array.isArray(next.brief) && next.generated > edition.generated) {
+    if (Array.isArray(next.items) && Array.isArray(next.brief) && (
+      next.generated > edition.generated ||
+      (next.generated === edition.generated && JSON.stringify(next.items) !== JSON.stringify(edition.items))
+    )) {
       edition = next;
       renderEdition();
     }
