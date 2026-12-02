@@ -187,6 +187,15 @@
       "source": "OpenAI",
       "published": "2026-11-30",
       "category": "us"
+    },
+    {
+      "id": "archive-20261130-anthropic-pace",
+      "title": "Глава Anthropic предложил правила, которые замедлят гонку ИИ",
+      "summary": "Дарио Амодеи предложил оценивать риски и проверять передовые модели, а также вводить паузу перед использованием таких моделей для разработки следующего поколения ИИ.",
+      "url": "https://www.exploit.media/iskusstviennyi-intielliekt/glava-anthropic-predlozhil-zakony-kotorye-pritormoziat-ii-gonku/",
+      "source": "Exploit Media",
+      "published": "2026-11-30T15:05:41Z",
+      "category": "us"
     }
   ]
 }
