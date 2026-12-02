@@ -9,9 +9,12 @@ const categories = new Map([
 const tz = "Europe/Moscow";
 const formatDate = new Intl.DateTimeFormat("ru", {dateStyle:"long", timeZone:tz});
 const formatStamp = new Intl.DateTimeFormat("ru", {dateStyle:"short", timeStyle:"short", timeZone:tz});
+const formatDayKey = new Intl.DateTimeFormat("sv-SE", {dateStyle:"short", timeZone:tz});
 const get = (id) => document.getElementById(id);
 let edition = JSON.parse(get("edition").textContent);
 let active = categories.has(location.hash.slice(1)) ? location.hash.slice(1) : "all";
+let archiveDay = null;
+let archiveMode = false;
 const pageSize = 12;
 let visible = pageSize;
 
@@ -115,13 +118,51 @@ function itemCard(item) {
 }
 const search = get("news-search");
 const normalizeSearch = (value) => value.normalize("NFKC").toLocaleLowerCase("ru").replaceAll("ё", "е");
+const calendarQuery = /^(\d{1,2}) (января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)(?: (\d{4})(?: г\.?)?)?$/u;
+const publishedDay = (item) => item.published.length === 10 ? item.published : formatDayKey.format(new Date(item.published));
+const archiveLabel = (day) => formatDate.format(new Date(day + "T12:00:00+03:00"));
+
+function renderArchive() {
+  const hash = location.hash;
+  const dated = hash.match(/^#day-(\d{4}-\d{2}-\d{2})$/);
+  const days = [...new Set(edition.items.map(publishedDay))].filter((day) => day < edition.day).sort();
+  archiveMode = hash === "#archive" || Boolean(dated);
+  archiveDay = dated ? dated[1] : archiveMode ? days.at(-1) ?? null : null;
+
+  get("news-title").textContent = archiveMode
+    ? archiveDay && days.includes(archiveDay) ? "Новости за " + archiveLabel(archiveDay) : "Архив новостей"
+    : "Лента новостей";
+  get("archive-home").hidden = archiveMode || !days.length;
+  get("archive-live").hidden = !archiveMode;
+  const older = days.findLast((day) => day < (archiveDay ?? edition.day));
+  const newer = archiveDay ? days.find((day) => day > archiveDay) : null;
+  for (const [id, day, label] of [
+    ["archive-older", older, "Предыдущий день"],
+    ["archive-newer", newer, "Следующий день"]
+  ]) {
+    const link = get(id);
+    link.hidden = !day;
+    if (day) {
+      link.href = "#day-" + day;
+      link.setAttribute("aria-label", label + ", " + archiveLabel(day));
+    }
+  }
+}
+
 function renderNews() {
-  const query = normalizeSearch(search.value).trim();
+  const query = normalizeSearch(search.value).trim().replace(/\s+/g, " ");
+  const dateMatch = query.match(calendarQuery);
   const terms = query ? query.split(/\s+/) : [];
   const items = edition.items.filter((item) => {
     if (active !== "all" && active !== item.category) return false;
-    const date = formatDate.format(new Date(item.published));
-    const text = normalizeSearch([item.title, item.summary, item.source, categories.get(item.category), date].join(" "));
+    if (archiveMode && publishedDay(item) !== archiveDay) return false;
+    if (dateMatch) {
+      const date = normalizeSearch(formatDate.format(new Date(item.published)));
+      const [, day, month, year] = dateMatch;
+      const prefix = [Number(day), month, year].filter(Boolean).join(" ");
+      return date.startsWith(prefix + " ") || date === prefix;
+    }
+    const text = normalizeSearch([item.title, item.summary, item.source, categories.get(item.category)].join(" "));
     return terms.every((term) => text.includes(term));
   });
   get("clear-search").hidden = !search.value;
@@ -130,7 +171,9 @@ function renderNews() {
   get("news-grid").replaceChildren(...items.slice(0, visible).map(itemCard));
   get("more").hidden = visible >= items.length;
   get("empty").hidden = items.length > 0;
-  get("empty").textContent = query ? "По этому запросу ничего не найдено." : "В этой рубрике пока нет материалов.";
+  get("empty").textContent = query ? "По этому запросу ничего не найдено."
+    : archiveMode && active === "all" ? "За этот день в архиве пока нет новостей."
+    : "В этой рубрике пока нет материалов.";
 }
 search.addEventListener("input", () => {
   visible = pageSize;
@@ -158,6 +201,7 @@ function renderEdition() {
   get("top-stories").hidden = !stories.length;
   get("brief-empty").hidden = !!stories.length;
   get("brief-empty").textContent = "В выпуске пока нет материалов за этот день.";
+  renderArchive();
   renderNews();
 }
 for (const [id, title] of categories) {
@@ -167,7 +211,7 @@ for (const [id, title] of categories) {
   button.addEventListener("click", () => {
     active = id;
     visible = pageSize;
-    history.replaceState(null, "", id === "all" ? "#news" : "#" + id);
+    if (!archiveMode) history.replaceState(null, "", id === "all" ? "#news" : "#" + id);
     renderNews();
   });
   get("filters").append(button);
@@ -178,6 +222,17 @@ get("more").addEventListener("click", () => {
   renderNews();
   get("news-grid").children[index]?.querySelector("h3 a[href]")?.focus({preventScroll:true});
 });
+function renderSectionFromHash() {
+  const previousArchive = archiveMode;
+  renderArchive();
+  if (!archiveMode && !previousArchive && location.hash !== "#news") return;
+  active = "all";
+  visible = pageSize;
+  if (archiveMode || previousArchive) search.value = "";
+  renderNews();
+  if (archiveMode) get("news").scrollIntoView();
+}
+addEventListener("hashchange", renderSectionFromHash);
 const feedback = get("feedback");
 const feedbackForm = get("feedback-form");
 const feedbackSend = get("feedback-send");
@@ -256,4 +311,5 @@ async function refresh() {
 }
 labelTheme();
 renderEdition();
+if (archiveMode) get("news").scrollIntoView();
 setInterval(refresh, 15 * 60 * 1000);

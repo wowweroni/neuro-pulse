@@ -13,7 +13,7 @@
 <a class="skip" href="#news">К новостям</a>
 <header class="top shell">
 <a class="brand" href="./">NEURO<span>.</span>PULSE</a>
-<nav aria-label="Разделы сайта"><a href="#brief">Сводка</a><a href="#news">Лента</a></nav>
+<nav aria-label="Разделы сайта"><a href="#brief">Сводка</a><a href="#news">Лента</a><a href="#archive">Архив</a></nav>
 <button type="button" id="theme" class="theme" aria-label="Переключить цветовую тему"><span id="theme-icon" aria-hidden="true">◐</span> <span id="theme-label">Тема</span></button>
 </header>
 <main class="shell">
@@ -33,6 +33,12 @@
 </section>
 <section id="news" aria-labelledby="news-title">
 <div class="section-title"><h2 id="news-title">Лента новостей</h2><p id="news-count" role="status"></p></div>
+<nav id="archive" class="archive-nav" aria-label="Архив новостей">
+<a id="archive-home" href="#archive">Архив новостей</a>
+<a id="archive-older" href="#archive" hidden>← Предыдущий день</a>
+<a id="archive-newer" href="#archive" hidden>Следующий день →</a>
+<a id="archive-live" href="#news" hidden>К свежим новостям</a>
+</nav>
 <div class="news-search" role="search" aria-label="Поиск по ленте">
 <label for="news-search">Поиск по новостям</label>
 <div class="search-field">
