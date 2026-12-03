@@ -29,11 +29,11 @@
     {
       "id": "056fa1be8b007179adb8",
       "title": "OpenAI расширила доступ к Dots для подписчиков ChatGPT Plus",
-      "summary": "С сегодняшнего дня агенты Dots доступны подписчикам ChatGPT Plus за $20 в месяц; ранее доступ был у пользователей ChatGPT Pro от $100 в месяц, а также Business Premium и Enterprise. OpenAI расширила доступность Dots на Европейскую экономическую зону, Великобританию и Швейцарию и обновила мобильное приложение, чтобы упростить доступ к агентам.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "source": "The Verge · AI",
-      "published": "2026-12-02T14:30:00+00:00",
-      "category": "models"
+      "summary": "Dots — персональный помощник в ChatGPT, который может следить за задачами между диалогами, например заметить накладку в календаре. Доступ открывают подписчикам Plus от 18 лет в поддерживаемых регионах. Найти Dots можно в приложении ChatGPT или по адресу chatgpt.com/dots.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "source": "OpenAI",
+      "published": "2026-12-02",
+      "category": "practice"
     },
     {
       "id": "95be51e5180ad1df0014",
@@ -127,11 +127,11 @@
     },
     {
       "id": "d7a4a1e1febff055c340",
-      "title": "Google запускает голосовую модель Gemini 4 Live",
-      "summary": "Google заявляет, что Gemini 4 Live отвечает втрое быстрее предыдущего поколения. Компания также предоставляет разработчикам функцию proactive video: чат-бот может анализировать изображение с камеры или экрана и сообщать об изменениях. По данным Google, сервис Aira уже тестирует эту функцию для описания окружения и распознавания появляющихся в кадре объектов.",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "source": "The Verge · AI",
-      "published": "2026-12-02T19:01:43+00:00",
+      "title": "Google ускорила голосовой Gemini 4 Live и перевод речи в реальном времени",
+      "summary": "По данным Google, Gemini 4 Live начинает отвечать голосом более чем втрое быстрее предыдущей модели. Gemini 4 Live Translate сокращает задержку перед началом перевода почти вдвое и работает с более чем 70 языками. Обновление постепенно появляется в Google Translate и Google Meet.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "Google",
+      "published": "2026-12-02T17:00:00+00:00",
       "category": "models"
     },
     {
@@ -358,15 +358,6 @@
       "source": "words.filippo.io",
       "published": "2026-12-02T19:24:41+00:00",
       "category": "us"
-    },
-    {
-      "id": "80d0941dca9c80df523b",
-      "title": "OpenAI расширила доступ к dots для подписчиков ChatGPT Plus",
-      "summary": "OpenAI открыла доступ к проактивным ИИ-ассистентам dots всем подписчикам ChatGPT Plus по всему миру; сервис также стал доступен в ЕС, Великобритании и Швейцарии. В Enterprise ассистенты включены по умолчанию, но до 13 января 2027 года они бесплатны, а с 14 января начнётся списание платы.",
-      "url": "https://kod.ru/chatgpt-dots-plus",
-      "source": "Код Дурова",
-      "published": "2026-12-02T16:21:52+00:00",
-      "category": "models"
     },
     {
       "id": "2a63e3d913a6c17cc13f",
