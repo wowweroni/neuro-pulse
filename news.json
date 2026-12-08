@@ -1,6 +1,6 @@
 {
   "day": "2026-12-08",
-  "generated": "2026-12-08T03:44:34.317420+00:00",
+  "generated": "2026-12-08T03:50:46.301817+00:00",
   "brief": [],
   "mode": "horizon",
   "items": [
@@ -194,6 +194,132 @@
       "category": "practice"
     },
     {
+      "id": "4b705af8314543514db3",
+      "title": "Аналитик Avito создала ИИ-инструмент для подготовки ТЗ и настройки алертов",
+      "summary": "Старший аналитик Avito Недвижимости Маша Иванова рассказывает, как с помощью ИИ собрала инструмент, который готовит технические задания на продуктовое логирование и автоматически настраивает алерты. Она рассматривает вайбкод-прототип как начало разработки, а не её итог.",
+      "url": "https://habr.com/ru/companies/avito/articles/1115956/?utm_campaign=1115956&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр · Искусственный интеллект",
+      "published": "2026-12-07T11:56:55+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "3b6394352980880d4a21",
+      "title": "Мика Абдалла и Джош Хьюстон снялись в праздничной рекламе Abercrombie & Fitch",
+      "summary": "Актёры сериала «Вне кампуса» Мика Абдалла и Джош Хьюстон вновь сыграли пару в кампании Abercrombie & Fitch «Очень аберкромбийские каникулы», созданной UTA Advisory и MGX Creative. По сюжету герои готовят друг другу рождественские сюрпризы, несмотря на разлуку и снежную бурю; в комментариях зрители шутили, что ролик похож на документальный фильм об актёрах.",
+      "url": "https://news.designrush.com/abercrombie-off-campus-holiday-campaign-uta-advisory-mgx-creative",
+      "source": "sostav",
+      "published": "2026-12-07T11:14:01+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "a32a195b75454662247a",
+      "title": "PromtHub и Teammate создали для «Пятёрочки» ролик в стиле GTA VI",
+      "summary": "PromtHub и Teammate создали для «Пятёрочки» рекламный ролик с помощью нейросетей. В нём использованы стилистика GTA VI, культурные коды курортного города и интеграция бренда в игровой интерфейс.",
+      "url": "https://www.sostav.ru/publication/pyat-rochka-v-stile-gta-vi-89144.html",
+      "source": "Sostav",
+      "published": "2026-12-07T08:00:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "b730d98587dc2d21ac86",
+      "title": "В Telegram появилась рекомендательная новостная лента с рекламой между постами",
+      "summary": "Telegram запустил новостную ленту с рекомендациями. МТС Ads добавила формат размещения рекламы между публикациями в этой ленте.",
+      "url": "https://www.sostav.ru/publication/v-telegram-poyavitsya-novostnaya-lenta-s-rekomendatsiyami-89110.html",
+      "source": "sostav",
+      "published": "2026-12-07T06:04:13+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "544e2abfb274335b1767",
+      "title": "Siri Recap в бета-версии watchOS 27.3 пересказывала разговоры посторонних",
+      "summary": "Журналист 404 Media Джозеф Кокс сообщил, что при тестировании Siri Recap в бета-версии watchOS 27.3 Apple Watch создавали текстовые пересказы не только разговоров владельца, но и бесед посторонних людей рядом. Масштаб проблемы по описанному испытанию неясен.",
+      "url": "https://habr.com/ru/articles/1116710/?utm_campaign=1116710&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр · Искусственный интеллект",
+      "published": "2026-12-07T05:14:45+00:00",
+      "category": "us"
+    },
+    {
+      "id": "853f11da274c838227ed",
+      "title": "FT-GRPO снижает повторения и обрывы генерации в vision-language-модели",
+      "summary": "В препринте arXiv:2612.06666v1 авторы представили FT-GRPO: метод обучения, который использует замороженный пробник внимания к изображению только при равных наградах за выполнение задачи. На Qwen3-VL-8B-Thinking авторы сообщают о росте точности на 3,4 п. п. на тестах внутри распределения и на 2,4 п. п. в среднем по семи OOD-бенчмаркам; частота повторов из 4-грамм и обрывов генерации снизилась примерно на треть.",
+      "url": "https://arxiv.org/abs/2612.06666",
+      "source": "arXiv · Computation and Language",
+      "published": "2026-12-07T05:00:00+00:00",
+      "category": "models"
+    },
+    {
+      "id": "f38aefb09f57bbb6b856",
+      "title": "Apple обсуждает магазин ИИ-агентов для iPhone, но не анонсировала его",
+      "summary": "По данным Марка Гурмана из Bloomberg, Apple рассматривает вариант, при котором ИИ-агент разработчика устанавливался бы на iPhone вместе с его приложением. Компания не объявляла о запуске магазина и не называла сроков; тестируемые в бета-версиях iOS 27.3 интеграции Siri через App Intents, по материалу, с этой идеей не связаны.",
+      "url": "https://kod.ru/apple-app-store-ii-agenty",
+      "source": "Код Дурова",
+      "published": "2026-12-07T04:26:00+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "770be9b2f56abf13af87",
+      "title": "YouTube обсуждает допуск сторонних компаний к продаже рекламы",
+      "summary": "YouTube обсуждает возможность разрешить сторонним компаниям продавать рекламу на платформе. По данным материала Sostav, обсуждение проходит на фоне замедления роста рекламных доходов; о принятом решении не сообщается.",
+      "url": "https://www.sostav.ru/publication/youtube-mozhet-razreshit-storonnim-kompaniyam-prodavat-reklamu-89202.html",
+      "source": "Sostav",
+      "published": "2026-12-07T04:00:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "b1f10c61fe1a1d67cfa1",
+      "title": "Зарубежные селлеры рассматривают хранение товаров на складах в России",
+      "summary": "Зарубежные продавцы рассматривают перенос товаров на склады в России. По данным Sostav, введение НДС в размере 22% на трансграничные покупки может сделать локальное хранение выгоднее прямой доставки из-за рубежа.",
+      "url": "https://www.sostav.ru/publication/zarubezhnye-sellery-gotovyatsya-perenosit-tovary-na-sklady-v-rossii-89197.html",
+      "source": "Sostav",
+      "published": "2026-12-07T02:30:00+00:00",
+      "category": "ru"
+    },
+    {
+      "id": "cc3c5bc5abdedd070d9c",
+      "title": "llama.cpp b13040 добавил серверную поддержку именованных инструментов Anthropic",
+      "summary": "В выпущенной версии llama.cpp b13040 сервер поддерживает именованные инструменты Anthropic.",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+      "source": "github.com",
+      "published": "2026-12-06T23:52:53+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "2a85c7e34ed3dd7f116b",
+      "title": "Anything закрывает AI-конструктор приложений и советует перейти на Replit",
+      "summary": "Стартап Anything закрывает свой AI-конструктор приложений. Клиентам, создававшим в нём приложения, компания рекомендует перенести проекты в конкурирующий сервис Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-06T21:42:49+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "31b53a897dbe0ae55660",
+      "title": "NSA рассматривает ограничения на применение ИИ в криптографических исследованиях",
+      "summary": "По данным Reuters, Агентство национальной безопасности США (NSA) рассматривает возможность ограничить использование ИИ в криптографических исследованиях. Детали возможных мер не раскрыты.",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "www.reuters.com",
+      "published": "2026-12-06T20:29:13+00:00",
+      "category": "us"
+    },
+    {
+      "id": "51f17c9e819cda798345",
+      "title": "The New Republic: заместители Латника обратились в ФБР из-за его вмешательства в расследования Nvidia",
+      "summary": "The New Republic сообщает, что министр торговли США Говард Латник активно вмешивался в расследования, связанные с Nvidia. По данным издания, его заместители из-за этого обратились в ФБР.",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "newrepublic.com",
+      "published": "2026-12-06T20:21:36+00:00",
+      "category": "us"
+    },
+    {
+      "id": "baf1fbe7ea08f8705904",
+      "title": "Школьную ИИ-модель планируют представить в сентябре 2027 года",
+      "summary": "Минпросвещения, Минцифры и Сбер разрабатывают специализированную ИИ-модель для школьного образования; о планах представить её в сентябре 2027 года сообщил министр просвещения Сергей Кравцов в интервью ТАСС. По словам Кравцова, площадкой для апробации и тестирования может стать образовательный центр «Сириус».",
+      "url": "https://kod.ru/ii-model-dlya-shkol-2027",
+      "source": "Код Дурова",
+      "published": "2026-12-06T16:21:00+00:00",
+      "category": "ru"
+    },
+    {
       "id": "15836b6a47a7b08cdd3d",
       "title": "Hy4 и HyProver решили 65 открытых математических задач из 140",
       "summary": "По данным Tencent, модель Hy4 самостоятельно решила 52 задачи, а в связке с системой HyProver — ещё 13. Для формальной проверки доказательств использовался Lean.",
@@ -209,6 +335,15 @@
       "url": "https://www.sostav.ru/publication/snickers-vozvrashchaetsya-na-super-bowl-posle-semiletnego-pereryva-89196.html",
       "source": "Sostav",
       "published": "2026-12-06T15:53:01+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "1340e8f9aae7659f6e05",
+      "title": "Финансовый директор OpenAI: темп рекламной выручки в $3 млрд рассчитали по одному дню",
+      "summary": "По пересказу обсуждения, финансовый директор OpenAI пояснила, что показатель рекламной выручки в $3 млрд в годовом выражении рассчитали на основе одного дня. По словам участников обсуждения, она также оговорила, что не ожидает устойчивости этого темпа в ближайшей перспективе.",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "twitter.com",
+      "published": "2026-12-06T14:46:23+00:00",
       "category": "marketing"
     },
     {
@@ -372,87 +507,6 @@
       "source": "TechCrunch · AI",
       "published": "2026-12-07T14:00:00+00:00",
       "category": "models"
-    },
-    {
-      "id": "f38aefb09f57bbb6b856",
-      "title": "Apple обсуждает магазин ИИ-агентов для iPhone, но не анонсировала его",
-      "summary": "По данным Марка Гурмана из Bloomberg, Apple рассматривает вариант, при котором ИИ-агент разработчика устанавливался бы на iPhone вместе с его приложением — по аналогии с расширениями iMessage. Компания не объявляла о запуске магазина и не называла сроков; тестируемые в бета-версиях iOS 27.3 интеграции Siri через App Intents, по материалу, с этой идеей не связаны.",
-      "url": "https://kod.ru/apple-app-store-ii-agenty",
-      "source": "Код Дурова",
-      "published": "2026-12-07T04:26:00+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "770be9b2f56abf13af87",
-      "title": "YouTube обсуждает продажу рекламы через сторонние компании",
-      "summary": "YouTube обсуждает возможность разрешить сторонним компаниям продавать рекламу на платформе. Мера рассматривается на фоне замедления роста рекламных доходов; о принятом решении или деталях пока не сообщается.",
-      "url": "https://www.sostav.ru/publication/youtube-mozhet-razreshit-storonnim-kompaniyam-prodavat-reklamu-89202.html",
-      "source": "Sostav",
-      "published": "2026-12-07T04:00:00+00:00",
-      "category": "marketing"
-    },
-    {
-      "id": "b1f10c61fe1a1d67cfa1",
-      "title": "Зарубежные продавцы могут перенести товары на склады в России из-за НДС",
-      "summary": "Введение НДС в размере 22% на трансграничные покупки может сделать хранение товаров на складах в России выгоднее прямой доставки из-за рубежа. Зарубежные селлеры рассматривают такой перенос.",
-      "url": "https://www.sostav.ru/publication/zarubezhnye-sellery-gotovyatsya-perenosit-tovary-na-sklady-v-rossii-89197.html",
-      "source": "Sostav",
-      "published": "2026-12-07T02:30:00+00:00",
-      "category": "ru"
-    },
-    {
-      "id": "cc3c5bc5abdedd070d9c",
-      "title": "llama.cpp b13040 добавил поддержку именованных инструментов Anthropic",
-      "summary": "В выпущенной версии llama.cpp b13040 сервер получил поддержку именованных инструментов Anthropic. Сборки доступны для macOS, iOS, Linux, Android и Windows.",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
-      "source": "github.com",
-      "published": "2026-12-06T23:52:53+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "2a85c7e34ed3dd7f116b",
-      "title": "Anything закрывает AI-конструктор приложений и советует перейти на Replit",
-      "summary": "Стартап Anything закрывает свой AI-конструктор приложений. Клиентам, создававшим в нём приложения, компания рекомендует перенести проекты в конкурирующий сервис Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch · AI",
-      "published": "2026-12-06T21:42:49+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "31b53a897dbe0ae55660",
-      "title": "NSA рассматривает ограничения на применение ИИ в криптографических исследованиях",
-      "summary": "По данным Reuters, NSA рассматривает ограничения на использование ИИ в криптографических исследованиях. Детали возможных мер пока не раскрыты.",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "source": "www.reuters.com",
-      "published": "2026-12-06T20:29:13+00:00",
-      "category": "us"
-    },
-    {
-      "id": "51f17c9e819cda798345",
-      "title": "Заместители Латника обратились в ФБР из-за его вмешательства в расследования Nvidia",
-      "summary": "The New Republic сообщает, что министр торговли США Говард Латник вмешивался в расследования, связанные с Nvidia, настолько активно, что его заместители обратились в ФБР. Подробности в предоставленном материале отсутствуют.",
-      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-      "source": "newrepublic.com",
-      "published": "2026-12-06T20:21:36+00:00",
-      "category": "us"
-    },
-    {
-      "id": "baf1fbe7ea08f8705904",
-      "title": "Школьную ИИ-модель планируют представить в сентябре 2027 года",
-      "summary": "Минпросвещения, Минцифры и Сбер разрабатывают специализированную ИИ-модель для школьного образования по поручению президента. Министр просвещения Сергей Кравцов сообщил ТАСС, что её планируют представить в сентябре 2027 года; площадкой для апробации и тестирования может стать образовательный центр «Сириус».",
-      "url": "https://kod.ru/ii-model-dlya-shkol-2027",
-      "source": "Код Дурова",
-      "published": "2026-12-06T16:21:00+00:00",
-      "category": "ru"
-    },
-    {
-      "id": "1340e8f9aae7659f6e05",
-      "title": "Финдиректор OpenAI: показатель рекламной выручки в $3 млрд в годовом выражении рассчитали по одному дню",
-      "summary": "По пересказу обсуждения, финансовый директор OpenAI пояснила, что оценка в $3 млрд годовой рекламной выручки основана на данных за один день. Она также оговорила, что не ожидает устойчивости этого темпа в ближайшей перспективе.",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "source": "twitter.com",
-      "published": "2026-12-06T14:46:23+00:00",
-      "category": "marketing"
     },
     {
       "id": "dfefb9f86837fa62c15b",
