@@ -1,8 +1,8 @@
 {
   "day": "2026-12-10",
-  "generated": "2026-12-10T06:14:31.360938+00:00",
+  "generated": "2026-12-10T07:45:09.218360+00:00",
   "brief": [
-    "24af17d4f6e9c01a9376",
+    "1eb6476b4c55bef7ce82",
     "10e36ebad572e78230c1",
     "bdc4caaf08bc9b9b9f25"
   ],
@@ -81,21 +81,21 @@
       "category": "practice"
     },
     {
+      "id": "1eb6476b4c55bef7ce82",
+      "title": "Google AI Ultra разрешили использовать в семи сторонних ИИ-агентах",
+      "summary": "Google запустила пилот до 9 января 2027 года: подписчики Google AI Ultra могут подключить отдельный месячный лимит в Amp, fx от Vercel, Hermes Agent, omp, OpenClaw, OpenCode и Pi. Доступны Gemini 4 Neon, Gemini 4 Carbon, Gemini 4 Hydrogen и Gemini 3.5 Flash-Lite; пилот предназначен для личных аккаунтов @gmail.com с индивидуальной подпиской Ultra и для управляющих семейной группой. Подключение возможно через встроенную опцию Google AI Ultra plan в поддерживаемом приложении; участники семейной группы, подписчики Pro и Plus, а также аккаунты Workspace, Education и Ultra for Business не допущены.",
+      "url": "https://kod.ru/google-ai-ultra-coding-agents",
+      "source": "Код Дурова",
+      "published": "2026-12-10T07:21:52+00:00",
+      "category": "practice"
+    },
+    {
       "id": "6c41414defb5ecf498b2",
       "title": "ComfyUI v0.48.0 добавил поддержку новых моделей и узел разреженного внимания",
       "summary": "В выпущенной версии ComfyUI v0.48.0 появилась поддержка Ideogram 4.6, Fast PAN2 и Direct3D-V3, а также узел Model Sparse Attention с методом spark attention для Nvidia и AMD. Обновление также включает новые партнерские узлы для работы с видео и улучшения графического интерфейса.",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
       "source": "github.com",
       "published": "2026-12-09T20:37:32+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "24af17d4f6e9c01a9376",
-      "title": "Подписчики Google AI Ultra могут использовать Gemini 4 в сторонних coding-агентах",
-      "summary": "Google объявила, что подписчики Google AI Ultra могут использовать Gemini 4 в Amp, fx от Vercel, Hermes Agent, omp, OpenClaw, OpenCode и Pi.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google · AI",
-      "published": "2026-12-09T22:30:00+00:00",
       "category": "practice"
     },
     {
@@ -189,6 +189,168 @@
       "category": "marketing"
     },
     {
+      "id": "b47d88561152d0c23d5b",
+      "title": "ChatGPT for Real Estate помогает оценивать недвижимость и готовить объявления",
+      "summary": "По сообщению Telegram-канала, OpenAI представила ChatGPT for Real Estate: инструмент принимает фотографии объекта и адрес, помогает оценить недвижимость и составить объявление. Также с его помощью можно создать одностраничный сайт объекта.",
+      "url": "https://openai.com/business/plugins/real-estate-agent/",
+      "source": "neuraldvig",
+      "published": "2026-12-09T21:57:53+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "0d72d815dfe4a531f249",
+      "title": "В Claude появится Explore для поиска артефактов коллег",
+      "summary": "Anthropic запускает в Claude страницу Explore, где можно будет находить артефакты, созданные коллегами. Компания также выпускает отдельную подборку публичных артефактов.",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-09T19:00:00+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "9aaa3714ce73d7126d38",
+      "title": "ChatGPT добавит предупреждения и временную приостановку доступа при разговорах о насилии",
+      "summary": "OpenAI сообщила о новых мерах защиты ChatGPT для разговоров, демонстрирующих «устойчивый и вызывающий обеспокоенность интерес к насилию»: сервис может показывать предупреждения, завершать беседу и временно приостанавливать доступ к аккаунту. По данным OpenAI, в тестировании аккаунты с включёнными мерами отправляли на 43% меньше сообщений, которые система сочла указывающими на потенциальный риск причинения вреда другим.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-09T18:00:00+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "e1b3e739a1734f8d9af6",
+      "title": "Спутник TEMPO зафиксировал выбросы турбин дата-центра Colossus 2",
+      "summary": "По данным спутника TEMPO, изученным учёными MIT и Carbon Mapper, после запуска турбин для Colossus 2 в 2025 году облако диоксида азота за восемь месяцев распространилось на жилые районы Мемфиса и школы. В августе 2026 года выбросы оксидов азота достигли примерно 1250 кг в час; SpaceXSI утверждает в суде, что ухудшения качества воздуха не было, а исследователи отмечают, что наземные датчики могли не уловить загрязнение. В ноябре дата-центр подключили к сети, и компания начала переходить на постоянные турбины с фильтрами.",
+      "url": "https://kod.ru/colossus-2-vybrosy-sputnik",
+      "source": "Код Дурова",
+      "published": "2026-12-09T17:46:18+00:00",
+      "category": "us"
+    },
+    {
+      "id": "8c2df18285f95a8dd742",
+      "title": "Hercules привлёк $41 млн на создание корпоративных приложений с помощью ИИ",
+      "summary": "Стартап Hercules привлёк $41 млн при поддержке General Catalyst и a16z. Компания намерена помогать бизнесу заменять готовое ПО индивидуальными приложениями, созданными с помощью ИИ.",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-09T17:00:00+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "26d5baaf116852c03030",
+      "title": "Amazon и Wondery будут эксклюзивно продавать рекламу Кая Сената",
+      "summary": "Amazon и продюсерская сеть Wondery заключили многолетнее соглашение об эксклюзивной продаже рекламы и спонсорств для Кая Сената на Twitch, YouTube и площадках Amazon.",
+      "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
+      "source": "Marketing Dive",
+      "published": "2026-12-09T14:49:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "f97218c1caa959a52a90",
+      "title": "OpenAI предлагает до $300 тыс. рекламных кредитов за рост расходов в ChatGPT",
+      "summary": "OpenAI начисляет рекламодателям до $300 тыс. рекламных кредитов за увеличение расходов на продвижение в ChatGPT. TikTok Shop сообщил о росте оборота в Великобритании на 106% во время ноябрьских распродаж, а продаж в прямых трансляциях — на 190%.",
+      "url": "https://s.adindex.ru/S1bGtj5",
+      "source": "adindex",
+      "published": "2026-12-09T13:34:15+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "2343ae69d641909ee137",
+      "title": "«Магнит ADS» предоставила агентствам доступ к бета-версии онлайн-медиапланера",
+      "summary": "Рекламные агентства могут самостоятельно планировать in-store-кампании в онлайн-медиапланере «Магнит ADS» — доступна его бета-версия. В компании намекнули, что доступ могут расширить для других игроков рынка.",
+      "url": "https://s.adindex.ru/UUIVE5c",
+      "source": "adindex",
+      "published": "2026-12-09T09:31:10+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "aad4e80857f5e06c29ec",
+      "title": "Junie Local запускает Inkling-2-Mini с контекстом до 500K токенов",
+      "summary": "В раннем превью Junie Local доступен запуск модели Inkling-2-Mini с контекстом до 500K токенов на дискретной видеокарте с 16 ГБ VRAM и 16 ГБ оперативной памяти. В материале приводятся замеры на RTX 4090: 4 067 / 106 ток/с при контексте 64K и 2 679 / 76 ток/с при 384K; это пока не финальный релиз.",
+      "url": "https://habr.com/ru/articles/1117628/?utm_campaign=1117628&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр · Машинное обучение",
+      "published": "2026-12-09T05:46:43+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "38a073491c11e5209a43",
+      "title": "Авторы каналов в MAX смогут получать до 50% стоимости проданных товаров",
+      "summary": "В мессенджере MAX запустили публикации с рекомендациями товаров и ссылками на покупку. Авторы каналов смогут получать до 50% стоимости проданных товаров.",
+      "url": "https://www.sostav.ru/publication/avtory-kanalov-v-max-smogut-poluchat-do-50-stoimosti-prodannykh-tovarov-89299.html",
+      "source": "Sostav",
+      "published": "2026-12-09T04:00:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "ef941f27734bd4e9bad5",
+      "title": "В Codex rust-v0.175.0 добавили запуск облачных задач из скриптов",
+      "summary": "В релизе OpenAI Codex rust-v0.175.0 команда `codex exec --cloud` запускает облачные задачи из скриптов, позволяет возобновлять существующие Cloud-потоки и передавать результаты в формате JSON. Команда `/diff` теперь показывает подготовленные, неподготовленные и неотслеживаемые изменения во всём рабочем дереве, в том числе при запуске из подкаталога.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "source": "github.com",
+      "published": "2026-12-09T01:53:45+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "6a5274462c6df192cde9",
+      "title": "Microsoft представила локальные модели Sico-GUI для управления Android",
+      "summary": "Модели Sico-GUI предназначены для управления Android-устройством от лица пользователя. Семейство включает четыре варианта размером 0,8, 2, 4 и 9 млрд параметров.",
+      "url": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр · Искусственный интеллект",
+      "published": "2026-12-08T22:38:01+00:00",
+      "category": "models"
+    },
+    {
+      "id": "d52ecee2b6c8055ac266",
+      "title": "Anthropic ограничила Claude в исследованиях по взлому криптографии",
+      "summary": "С 8 декабря Anthropic запретила использовать Claude для разработки новых или улучшенных способов взлома широко распространённой криптографии и защищённых протоколов. Технические фильтры действуют в Claude Opus 5.5, Fable 5.2 и Mythos 5.2 для всех клиентов, включая участников Cyber Verification Program; обычные задачи, например поиск ошибок в криптографическом коде, остаются разрешены.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge · AI",
+      "published": "2026-12-08T21:31:00+00:00",
+      "category": "models"
+    },
+    {
+      "id": "b7dfc2088c8bfefa4f7c",
+      "title": "Cloudflare выпустила CLI cf 1.0 в общий доступ",
+      "summary": "Cloudflare объявила о выходе CLI cf 1.0 в общий доступ. Инструмент позволяет управлять сервисами платформы из командной строки и может использоваться в агентных рабочих процессах.",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "developers.cloudflare.com",
+      "published": "2026-12-08T20:39:37+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "4816f202c85eefc0393d",
+      "title": "SPECTER3 предназначена для поиска научных публикаций и патентов",
+      "summary": "Hugging Face опубликовала материал о SPECTER3 — модели эмбеддингов для поиска научных публикаций и извлечения патентов. Подробности о доступности и результатах в предоставленных данных не указаны.",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "published": "2026-12-08T20:06:21+00:00",
+      "category": "models"
+    },
+    {
+      "id": "67ffa930d7cbfc595587",
+      "title": "Quick Share с AirDrop поддерживают более 70 Android-устройств",
+      "summary": "Google обновила список Android-устройств, которые через Quick Share могут обмениваться файлами с iPhone, iPad и Mac по AirDrop; с июня список почти удвоился. В него входят модели Samsung, Honor, Xiaomi, Google, OPPO, Vivo, Infinix и Motorola, а также устройства OnePlus, Realme, Sony и Lenovo.",
+      "url": "https://kod.ru/airdrop-android-spisok",
+      "source": "Код Дурова",
+      "published": "2026-12-08T18:01:57+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "c876d96cc3a8eb732c3c",
+      "title": "Google Analytics предлагает анализировать результаты 2026 года с Ask Advisor",
+      "summary": "В Google Analytics можно использовать диалоговые инсайты Gemini в Ask Advisor, чтобы оценить результаты за 2026 год и диагностировать эффективность. Google предлагает применять их при планировании на 2027 год.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google · AI",
+      "published": "2026-12-08T17:00:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "a3ffa76f2dd2ed436ae6",
+      "title": "Китай планирует разработать стандарт этики для роботов за 18 месяцев",
+      "summary": "По сообщению Hi, AI, Министерство промышленности Китая планирует в течение 18 месяцев разработать стандарт взаимодействия роботов с людьми. В публикации говорится, что проект может предусматривать напоминания о том, что робот — машина, отключение имитации эмоций и запрос согласия на интимный контакт; детали требований пока не приведены.",
+      "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b832f7923a304758a897f33b2128c9f4.pdf",
+      "source": "hiaimedia",
+      "published": "2026-12-08T15:25:21+00:00",
+      "category": "china"
+    },
+    {
       "id": "5b3acdf739169f5c29e4",
       "title": "BBC сообщила, что Gemini и Grok выдали инструкции по изготовлению бомбы",
       "summary": "По сообщению BBC, журналисты получили от Gemini и Grok инструкции по изготовлению бомбы и попросили военных специалистов проверить их, точно следуя указаниям. В пересказе говорится, что специалисты изготовили бомбу с дистанционным управлением; одна из моделей также дала советы, как избежать слежки.",
@@ -196,6 +358,15 @@
       "source": "neuraldvig",
       "published": "2026-12-08T13:18:54+00:00",
       "category": "models"
+    },
+    {
+      "id": "d5f0d6b434c9dafd8b3a",
+      "title": "Rambler&Co запустил рекламный GEO-продукт",
+      "summary": "В пилотном проекте статья «Ленты.ру» за три дня стала источником почти трети тематических ответов ИИ. Других подробностей о продукте и его доступности в источнике нет.",
+      "url": "https://www.sostav.ru/publication/rambler-co-zapustil-novyj-reklamnyj-geo-produkt-89289.html",
+      "source": "Sostav",
+      "published": "2026-12-08T13:05:00+00:00",
+      "category": "marketing"
     },
     {
       "id": "c13d7509a37edcf58bcd",
@@ -315,57 +486,12 @@
       "category": "us"
     },
     {
-      "id": "38a073491c11e5209a43",
-      "title": "Авторы каналов в MAX смогут получать комиссию с продаж товаров",
-      "summary": "В мессенджере MAX запустили публикации с рекомендациями товаров и ссылками на покупку. Авторы каналов смогут получать до 50% стоимости проданных товаров.",
-      "url": "https://www.sostav.ru/publication/avtory-kanalov-v-max-smogut-poluchat-do-50-stoimosti-prodannykh-tovarov-89299.html",
-      "source": "Sostav",
-      "published": "2026-12-09T04:00:00+00:00",
-      "category": "marketing"
-    },
-    {
-      "id": "6a5274462c6df192cde9",
-      "title": "Microsoft представила локальные модели Sico-GUI для управления Android",
-      "summary": "Семейство Sico-GUI предназначено для управления Android-устройством от лица пользователя. Модели представлены в четырёх вариантах: 0,8, 2, 4 и 9 млрд параметров.",
-      "url": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр · Искусственный интеллект",
-      "published": "2026-12-08T22:38:01+00:00",
-      "category": "models"
-    },
-    {
-      "id": "d52ecee2b6c8055ac266",
-      "title": "Anthropic ограничила Claude в исследованиях взлома криптографии",
-      "summary": "С 8 декабря Anthropic запретила использовать Claude Opus 5.5, Fable 5.2 и Mythos 5.2 для разработки новых способов взлома распространённых криптографических алгоритмов и защищённых протоколов; технические фильтры действуют для всех клиентов, включая участников Cyber Verification Program. Обычные задачи — например, поиск ошибок в криптографическом коде и замена устаревших шифров — остаются разрешёнными, хотя компания предупреждает о возможных ложных срабатываниях.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "source": "The Verge · AI",
-      "published": "2026-12-08T21:31:00+00:00",
-      "category": "models"
-    },
-    {
-      "id": "b7dfc2088c8bfefa4f7c",
-      "title": "Cloudflare CLI cf 1.0 стал общедоступным",
-      "summary": "Cloudflare объявила о выпуске CLI cf 1.0 в общий доступ. По описанию в анализе материала, инструмент позволяет управлять сервисами платформы из командной строки и использовать его в агентных рабочих процессах.",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-      "source": "developers.cloudflare.com",
-      "published": "2026-12-08T20:39:37+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "4816f202c85eefc0393d",
-      "title": "SPECTER3 предназначена для поиска научных публикаций и патентов",
-      "summary": "Hugging Face сообщает о SPECTER3 — модели эмбеддингов для поиска научных публикаций и извлечения патентов. Подробности о доступности и возможностях модели в предоставленных материалах не указаны.",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "published": "2026-12-08T20:06:21+00:00",
-      "category": "models"
-    },
-    {
-      "id": "67ffa930d7cbfc595587",
-      "title": "Quick Share с поддержкой AirDrop доступен на более чем 70 Android-устройствах",
-      "summary": "Google обновила список Android-устройств, которые через Quick Share могут обмениваться файлами с iPhone, iPad и Mac по AirDrop; с июня их стало почти вдвое больше. В перечень вошли модели Samsung, Honor, Xiaomi, Google, OPPO, Vivo, Infinix, Motorola, OnePlus, Realme, Sony и Lenovo.",
-      "url": "https://kod.ru/airdrop-android-spisok",
-      "source": "Код Дурова",
-      "published": "2026-12-08T18:01:57+00:00",
+      "id": "24af17d4f6e9c01a9376",
+      "title": "Подписчики Google AI Ultra могут использовать Gemini 4 в сторонних coding-агентах",
+      "summary": "Google объявила, что подписчики Google AI Ultra могут использовать Gemini 4 в Amp, fx от Vercel, Hermes Agent, omp, OpenClaw, OpenCode и Pi.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google · AI",
+      "published": "2026-12-09T22:30:00+00:00",
       "category": "practice"
     },
     {
@@ -378,39 +504,12 @@
       "category": "models"
     },
     {
-      "id": "c876d96cc3a8eb732c3c",
-      "title": "Google Analytics предлагает анализировать результаты 2026 года с Ask Advisor",
-      "summary": "В Google Analytics можно использовать Ask Advisor и диалоговые инсайты Gemini, чтобы оценить результаты за 2026 год и диагностировать эффективность. Google предлагает применять этот анализ при планировании 2027 года.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google · AI",
-      "published": "2026-12-08T17:00:00+00:00",
-      "category": "marketing"
-    },
-    {
-      "id": "a3ffa76f2dd2ed436ae6",
-      "title": "Китай планирует разработать стандарт этики взаимодействия людей с роботами",
-      "summary": "По сообщению Hi, AI, Министерство промышленности Китая планирует в течение 18 месяцев разработать стандарт для роботов. В публикации говорится, что он может предусматривать напоминания о том, что робот — машина, отключение имитации эмоций и запрос согласия на интимный контакт; детали требований пока не приведены.",
-      "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b832f7923a304758a897f33b2128c9f4.pdf",
-      "source": "hiaimedia",
-      "published": "2026-12-08T15:25:21+00:00",
-      "category": "china"
-    },
-    {
       "id": "5ac72a1fa965e1802c87",
       "title": "Travelata.ru сообщила о росте продаж на 60% благодаря поисковому ретаргетингу",
       "summary": "Travelata.ru и Think Agency рассказали, что анализ спроса и тестирование гипотез в кампании с поисковым ретаргетингом и товарным фидом помогли увеличить продажи на 60% и вчетверо снизить стоимость привлечения бронирования.",
       "url": "https://www.sostav.ru/publication/kejs-travelata-ru-i-think-agency-89282.html",
       "source": "Sostav",
       "published": "2026-12-08T14:40:00+00:00",
-      "category": "marketing"
-    },
-    {
-      "id": "d5f0d6b434c9dafd8b3a",
-      "title": "Rambler&Co запустил рекламный GEO-продукт",
-      "summary": "В пилотном проекте статья «Ленты.ру» за три дня стала источником почти трети тематических ответов ИИ. Других подробностей о продукте в предоставленном описании нет.",
-      "url": "https://www.sostav.ru/publication/rambler-co-zapustil-novyj-reklamnyj-geo-produkt-89289.html",
-      "source": "Sostav",
-      "published": "2026-12-08T13:05:00+00:00",
       "category": "marketing"
     },
     {
