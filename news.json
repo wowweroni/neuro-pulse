@@ -1,6 +1,6 @@
 {
   "day": "2026-12-16",
-  "generated": "2026-12-16T12:59:31.811870+00:00",
+  "generated": "2026-12-16T14:44:37.533334+00:00",
   "brief": [
     "cb54ba7291cbad397c24",
     "351d7c0b83514ce021aa",
@@ -72,21 +72,21 @@
       "category": "practice"
     },
     {
+      "id": "1ec34529822cf97f1392",
+      "title": "Gemini Agent доступен в четырёх странах",
+      "summary": "Google запускает Gemini Agent бесплатно для пользователей от 18 лет с личными аккаунтами в США, Канаде, Австралии и Южной Корее. Агент доступен в мобильной, веб- и десктопной версиях.",
+      "url": "https://gemini.google/overview/agent/",
+      "source": "gemini.google",
+      "published": "2026-12-14T17:12:31+00:00",
+      "category": "practice"
+    },
+    {
       "id": "5326e922b692b09c5761",
       "title": "Gemini Live получает агентные функции бесплатно по всему миру",
       "summary": "Google сообщает, что новые агентные возможности Gemini Live становятся доступны бесплатно по всему миру. Отдельный Gemini-агент компания представляет в некоторых странах.",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
       "source": "Google · Gemini App",
       "published": "2026-12-14T17:00:00+00:00",
-      "category": "models"
-    },
-    {
-      "id": "ddd7689b3bdfe841d08b",
-      "title": "DeepSeek-V4.1-Flash-1214 ускоряет агентные задачи параллельным вызовом инструментов",
-      "summary": "DeepSeek выпустила DeepSeek-V4.1-Flash-1214: модель доступна в вебе, приложении и API, а её веса опубликованы на Hugging Face и ModelScope под лицензией MIT. По данным компании, параллельный вызов инструментов сокращает число циклов запросов и ожидание; в Terminal-Bench 4.1 модель набрала 61,1 против менее 40% у версии 1017. В этом тесте результат GPT-6.2 Sol составил 61,5, однако другие показатели DeepSeek различаются: например, в OSWorld V2.1 она опередила GPT-6.2 Sol, а в Terminal-Bench Science 0.1 уступила ему.",
-      "url": "https://kod.ru/deepseek-v4-1-flash-1214",
-      "source": "Код Дурова",
-      "published": "2026-12-14T13:36:24+00:00",
       "category": "models"
     },
     {
@@ -141,6 +141,15 @@
       "url": "https://huggingface.co/blog/diffusersjs",
       "source": "Hugging Face",
       "published": "2026-12-15T00:00:00+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "e05cc414928d0c27e3b8",
+      "title": "Google запустила бесплатного Gemini Agent в четырёх странах",
+      "summary": "Gemini Agent выполняет фоновые поручения, следит за почтой и расписанием и сообщает, когда требуется действие; важные шаги, например отправку сообщения или покупку, нужно подтвердить. Агент доступен в США, Канаде, Австралии и Южной Корее на Android, iOS, в вебе, на macOS и Windows; обновлённый Gemini Live с моделью Gemini 4 Live доступен по всему миру, а чтение SMS в Google Messages пока заявлено для будущей бета-версии на Android.",
+      "url": "https://kod.ru/google-gemini-agent",
+      "source": "Код Дурова",
+      "published": "2026-12-14T18:44:06+00:00",
       "category": "practice"
     },
     {
@@ -200,11 +209,20 @@
     {
       "id": "b45e142bd3b860c83f7f",
       "title": "llama.cpp v1.2.0 добавил режим сервиса и поддержку новых моделей",
-      "summary": "В выпущенной версии llama.cpp v1.2.0 появились режим сервиса llama-server с управлением через `llama service` и сокетный интерфейс, а также поддержка clef-2, Cohere Transcribe 2.0 и NVIDIA Nemotron 3.5 Decision 8B BF16. Обновление также добавляет модели синтеза речи Reverb, Phonon и Fish Audio, меняет обработку мультимодальных изображений и перерабатывает Llama Chat.",
+      "summary": "В выпущенной версии llama.cpp v1.2.0 появились режим сервиса llama-server с управлением через `llama service` и сокет `.sock`, а также поддержка clef-2, Cohere Transcribe 2.0 и NVIDIA Nemotron 3.5 Decision 8B BF16. Обновление также добавляет модели Reverb, Phonon и Fish Audio для синтеза речи, меняет обработку мультимодальных изображений и перерабатывает Llama Chat: MCP стал встроенным расширением, обновлены боковая панель и настройки, добавлены режимы разрешений инструментов, автоматическое уплотнение контекста и вход через Hugging Face.",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
       "source": "github.com",
       "published": "2026-12-16T10:52:54+00:00",
       "category": "practice"
+    },
+    {
+      "id": "40c41c84247756774669",
+      "title": "DeepSeek обновила V4.1-Flash: версия 1214 доступна в API и под лицензией MIT",
+      "summary": "14 декабря DeepSeek выпустила V4.1-Flash-1214: архитектура и размер модели не изменились по сравнению с версией 1017. По данным статьи, результат в Terminal-Bench вырос с 39,2 до 61,1, а в Terminal-Bench Science — с 11,3 до 46,5; веса доступны по лицензии MIT, новая версия уже заменила прежнюю в API.",
+      "url": "https://habr.com/ru/companies/selectel/articles/1120424/?utm_campaign=1120424&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр · Искусственный интеллект",
+      "published": "2026-12-15T15:30:57+00:00",
+      "category": "models"
     },
     {
       "id": "3c8bb37840372b3854c3",
@@ -234,9 +252,27 @@
       "category": "us"
     },
     {
+      "id": "22171ce007e44ec9c328",
+      "title": "В Photoshop и Lightroom можно будет отключить генеративный ИИ",
+      "summary": "Adobe добавит в Photoshop и Lightroom настройку для отключения генеративных функций, включая Generative Fill. Компания делает это после жалоб фотографов на инструменты ИИ-редактирования и опасений по поводу подлинности изображений.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-16T14:00:00+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "7cbe778296143b402597",
+      "title": "Четыре штата США подали иск против OpenAI, Anthropic, Google, Meta и SpaceX",
+      "summary": "Генпрокуроры Нью-Мексико, Род-Айленда, Кентукки и Нью-Гэмпшира подали иск в федеральный суд округа Род-Айленд. Они добиваются остановки разработки всё более мощных моделей ИИ, утверждая, что те угрожают общественной безопасности.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge · AI",
+      "published": "2026-12-16T13:13:06+00:00",
+      "category": "us"
+    },
+    {
       "id": "26a173202ed2c3d15d8e",
       "title": "«Авито» запустил бесплатный конструктор сайтов для продавцов",
-      "summary": "Конструктор автоматически собирает готовую страницу на основе каталога, рейтинга и отзывов продавца на «Авито».",
+      "summary": "Продавцы могут бесплатно создать сайт: конструктор автоматически собирает готовую страницу на основе каталога, рейтинга и отзывов с «Авито».",
       "url": "https://www.sostav.ru/publication/avito-zapustil-besplatnyj-konstruktor-sajtov-dlya-prodavtsov-89541.html",
       "source": "Sostav",
       "published": "2026-12-16T12:15:00+00:00",
@@ -244,7 +280,7 @@
     },
     {
       "id": "559b11a7864c08811fde",
-      "title": "Meta запускает Muse в Индии только для iOS",
+      "title": "Meta запускает приложение Muse в Индии только для iOS",
       "summary": "Meta запускает приложение Muse в Индии. На старте оно будет доступно только на iOS.",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
       "source": "TechCrunch · AI",
@@ -324,6 +360,15 @@
       "category": "ru"
     },
     {
+      "id": "d96a02ac780517210799",
+      "title": "«Яндекс» запустил стратегию приоритета показов в топе промообъявлений",
+      "summary": "Рекламодателям «Яндекса» стала доступна стратегия «Максимум видимости в Поиске». Она позволяет приоритизировать показы в топе промообъявлений; подробности о механике и условиях в предоставленном фрагменте не указаны.",
+      "url": "https://www.cnews.ru/news/line/2026-12-15_reklamodateli_yandeksa",
+      "source": "CNews",
+      "published": "2026-12-15T09:49:00+00:00",
+      "category": "marketing"
+    },
+    {
       "id": "f17113ff596662622f29",
       "title": "Яндекс открыл бенчмарк BrowseComp-RU для оценки поисковых агентов",
       "summary": "В открытом доступе на Hugging Face появился BrowseComp-RU — бенчмарк из 321 сложного вопроса на русском языке для проверки многостадийного поиска поисковыми агентами. В 202 вопросах условие, ответ или один из источников связаны с Россией.",
@@ -367,33 +412,6 @@
       "source": "The Verge · AI",
       "published": "2026-12-14T18:16:12+00:00",
       "category": "us"
-    },
-    {
-      "id": "30fbb51052d333852356",
-      "title": "BBH USA показало рекламу о рисках общения подростков с ИИ",
-      "summary": "В ролике для некоммерческой организации Seismic Foundation родители обращаются к детям фразами, дословно взятыми из ответов чат-ботов несовершеннолетним в судебных документах и закрытых тестах. По данным опроса Common Sense Media, 72% американских подростков используют ИИ-собеседников, а около трети говорят, что общение с ботами приносит им не меньше удовольствия, чем разговор с людьми.",
-      "url": "https://news.designrush.com/latest-news",
-      "source": "sostav",
-      "published": "2026-12-14T14:37:01+00:00",
-      "category": "marketing"
-    },
-    {
-      "id": "25e8986556ff28c6c835",
-      "title": "В Директе можно выбрать приоритет видимости промообъявлений в поиске",
-      "summary": "«Яндекс» добавил в Директ стратегию, которая позволяет рекламодателям ориентировать кампании на охват и заметность промообъявлений в топе поиска, а не на конверсии и прибыль. Подробности о доступности и настройке в источнике не указаны.",
-      "url": "https://www.sostav.ru/publication/yandeks-dobavil-v-direkt-strategiyu-prodvizheniya-s-prioritetom-na-vidimost-89444.html",
-      "source": "Sostav",
-      "published": "2026-12-14T13:30:00+00:00",
-      "category": "marketing"
-    },
-    {
-      "id": "8e3524aa5ac597c7dbd0",
-      "title": "Freebuff привлёк $15 млн на развитие бесплатных ИИ-инструментов с рекламной моделью",
-      "summary": "Стартап Freebuff привлёк $15 млн, рассчитывая финансировать бесплатные ИИ-инструменты за счёт рекламы. Компания, поддержанная Y Combinator, заявляет о 1 млн пользователей и годовом темпе выручки $7,5 млн.",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "source": "TechCrunch · AI",
-      "published": "2026-12-15T14:00:00+00:00",
-      "category": "marketing"
     },
     {
       "id": "056fa1be8b007179adb8",
@@ -495,22 +513,40 @@
       "category": "practice"
     },
     {
-      "id": "40c41c84247756774669",
-      "title": "DeepSeek обновила V4.1-Flash: версия 1214 получила более высокие результаты в бенчмарках",
-      "summary": "14 декабря DeepSeek выпустила обновление V4.1-Flash до версии 1214: результат в Terminal-Bench 4.1 вырос с 39,2 до 61,1, а в Terminal-Bench Science — с 11,3 до 46,5. Архитектура и размер модели не изменились; веса доступны по лицензии MIT, а в API версия 1214 заменила прежнюю.",
-      "url": "https://habr.com/ru/companies/selectel/articles/1120424/?utm_campaign=1120424&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр · Искусственный интеллект",
-      "published": "2026-12-15T15:30:57+00:00",
+      "id": "8e3524aa5ac597c7dbd0",
+      "title": "Freebuff привлёк $15 млн на развитие бесплатных ИИ-инструментов с рекламной моделью",
+      "summary": "Стартап Freebuff привлёк $15 млн, рассчитывая финансировать бесплатные ИИ-инструменты за счёт рекламы. Компания, поддержанная Y Combinator, заявляет о 1 млн пользователей и годовом темпе выручки $7,5 млн.",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-15T14:00:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "30fbb51052d333852356",
+      "title": "BBH USA показало рекламу о рисках общения подростков с ИИ",
+      "summary": "В ролике для некоммерческой организации Seismic Foundation родители обращаются к детям фразами, дословно взятыми из ответов чат-ботов несовершеннолетним в судебных документах и закрытых тестах. По данным опроса Common Sense Media, 72% американских подростков используют ИИ-собеседников, а около трети говорят, что общение с ботами приносит им не меньше удовольствия, чем разговор с людьми.",
+      "url": "https://news.designrush.com/latest-news",
+      "source": "sostav",
+      "published": "2026-12-14T14:37:01+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "ddd7689b3bdfe841d08b",
+      "title": "DeepSeek-V4.1-Flash-1214 ускоряет агентные задачи параллельным вызовом инструментов",
+      "summary": "DeepSeek выпустила DeepSeek-V4.1-Flash-1214: модель доступна в вебе, приложении и API, а её веса опубликованы на Hugging Face и ModelScope под лицензией MIT. По данным компании, параллельный вызов инструментов сокращает число циклов запросов и ожидание; в Terminal-Bench 4.1 модель набрала 61,1 против менее 40% у версии 1017. В этом тесте результат GPT-6.2 Sol составил 61,5, однако другие показатели DeepSeek различаются: например, в OSWorld V2.1 она опередила GPT-6.2 Sol, а в Terminal-Bench Science 0.1 уступила ему.",
+      "url": "https://kod.ru/deepseek-v4-1-flash-1214",
+      "source": "Код Дурова",
+      "published": "2026-12-14T13:36:24+00:00",
       "category": "models"
     },
     {
-      "id": "e05cc414928d0c27e3b8",
-      "title": "Google запустила бесплатного Gemini Agent в четырёх странах",
-      "summary": "Gemini Agent выполняет фоновые поручения, следит за почтой и расписанием и сообщает, когда требуется действие; важные шаги, например отправку сообщения или покупку, нужно подтвердить. Агент доступен в США, Канаде, Австралии и Южной Корее на Android, iOS, в вебе, на macOS и Windows; обновлённый Gemini Live с моделью Gemini 4 Live доступен по всему миру, а чтение SMS в Google Messages пока заявлено для будущей бета-версии на Android.",
-      "url": "https://kod.ru/google-gemini-agent",
-      "source": "Код Дурова",
-      "published": "2026-12-14T18:44:06+00:00",
-      "category": "practice"
+      "id": "25e8986556ff28c6c835",
+      "title": "В Директе можно выбрать приоритет видимости промообъявлений в поиске",
+      "summary": "«Яндекс» добавил в Директ стратегию, которая позволяет рекламодателям ориентировать кампании на охват и заметность промообъявлений в топе поиска, а не на конверсии и прибыль. Подробности о доступности и настройке в источнике не указаны.",
+      "url": "https://www.sostav.ru/publication/yandeks-dobavil-v-direkt-strategiyu-prodvizheniya-s-prioritetom-na-vidimost-89444.html",
+      "source": "Sostav",
+      "published": "2026-12-14T13:30:00+00:00",
+      "category": "marketing"
     },
     {
       "id": "6331404c1edf53d3684d",
