@@ -1,10 +1,10 @@
 {
   "day": "2026-12-18",
-  "generated": "2026-12-18T19:20:16.116625+00:00",
+  "generated": "2026-12-18T20:59:36.410223+00:00",
   "brief": [
     "f8871670ab91b2d14355",
     "d5f66f509930544b5d8f",
-    "b784ebe564e1d79e4d28"
+    "3a13c726594b47fffc8c"
   ],
   "mode": "horizon",
   "items": [
@@ -52,15 +52,6 @@
       "source": "TechCrunch · AI",
       "published": "2026-12-17T18:00:08+00:00",
       "category": "practice"
-    },
-    {
-      "id": "82c960500bae17b2a702",
-      "title": "Google представила Gemini Live 1 и Gemini Live Duplex 1",
-      "summary": "Gemini Live 1 предназначена для производственных голосовых агентов и доступна в Google AI Studio и Gemini API. Gemini Live Duplex 1 поддерживает двустороннее мультимодальное взаимодействие; попробовать её можно в Google AI Studio, а создавать приложения — через Live Interactions API по WebRTC и WebSocket.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Google · Gemini Models",
-      "published": "2026-12-16T20:07:25+00:00",
-      "category": "models"
     },
     {
       "id": "cde4124590239b2ed055",
@@ -153,6 +144,15 @@
       "category": "ru"
     },
     {
+      "id": "96e93181cf895db75f24",
+      "title": "Meta открыла разработчикам модель голосовых взаимодействий Muse",
+      "summary": "Модель, которая обеспечивает голосовые взаимодействия Muse, теперь доступна разработчикам для использования в приложениях. Источник не уточняет условия доступа и поддерживаемые платформы.",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-17T18:00:31+00:00",
+      "category": "practice"
+    },
+    {
       "id": "65ac75d8972f2ac52a07",
       "title": "«Яндекс» добавит более 1,5 тысячи экранов и три формата наружной рекламы в Директ",
       "summary": "«Яндекс» планирует расширить сеть наружной рекламы более чем на 1,5 тысячи экранов. Рекламодателям «Директа» станут доступны билборды, ситиборды и суперсайты; сроки запуска не указаны.",
@@ -162,13 +162,13 @@
       "category": "marketing"
     },
     {
-      "id": "0ad3c50397eced315972",
-      "title": "Muse на AI-очках Meta в США получит новые функции",
-      "summary": "Обновление для AI-очков Meta в США позволит пользователям Muse обращаться к подключённым приложениям и сервисам, продолжать диалоги на разных устройствах и задавать собственное слово активации.",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch · AI",
-      "published": "2026-12-16T20:38:07+00:00",
-      "category": "us"
+      "id": "3a13c726594b47fffc8c",
+      "title": "LiteRT добавила ускорители для запуска Gemma 4 на настольных устройствах",
+      "summary": "Google представила новые ускорители LiteRT для запуска Gemma 4 на настольных устройствах. По сообщению участника обсуждения, Gemma 4 E2B на Apple Neural Engine суммировала документы в 1,5 раза быстрее и потребляла в 13,2 раза меньше энергии, чем LiteRT на GPU MacBook Pro с M4 Pro; это результат из комментария сообщества.",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "source": "developers.googleblog.com",
+      "published": "2026-12-18T14:57:47+00:00",
+      "category": "models"
     },
     {
       "id": "b784ebe564e1d79e4d28",
@@ -189,6 +189,15 @@
       "category": "models"
     },
     {
+      "id": "74dc0f134608008568da",
+      "title": "«Яндекс» добавил в «Алису AI» для бизнеса режим маркетолога",
+      "summary": "В вечерний дайджест AdIndex также вошли новости о рекламе, инфлюенс-маркетинге и инструментах Meta для создания видео и изображений. Подробности о режиме маркетолога в источнике не приводятся.",
+      "url": "https://adindex.ru/news/right/2026/12/17/352230.phtml",
+      "source": "adindex",
+      "published": "2026-12-17T16:01:01+00:00",
+      "category": "marketing"
+    },
+    {
       "id": "4b38e83ac24429498e70",
       "title": "Gradium выпустила три компактные открытые модели синтеза речи",
       "summary": "15 декабря Gradium представила на Hugging Face англоязычные модели Phonon 4.5M, Phonon 6.8M и Phonon 13M. Они работают на устройстве без сервера и интернета; в 8-битной версии вместе с кодеком занимают от 11,5 до 22,1 МБ.",
@@ -196,6 +205,33 @@
       "source": "Хабр · Машинное обучение",
       "published": "2026-12-17T07:01:02+00:00",
       "category": "models"
+    },
+    {
+      "id": "7d4d9ecdf3e686847ec4",
+      "title": "Anthropic предлагает до $100 млн грантов на проверку биологических гипотез Claude",
+      "summary": "Anthropic заявила, что тысячи агентов Claude проанализировали открытые геномные данные и сформулировали десятки тысяч потенциальных биологических открытий. Компания предлагает до $100 млн грантов ученым, которые проверят эти гипотезы; их практическая ценность пока не подтверждена.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge · AI",
+      "published": "2026-12-18T13:00:03+00:00",
+      "category": "models"
+    },
+    {
+      "id": "d57f0501ca2744d219ec",
+      "title": "ЕС запретил операции с посредниками для оплаты зарубежных подписок",
+      "summary": "В рамках 22-го пакета санкций ЕС запретил операции с популярными у россиян посредниками, через которые оплачивают зарубежные подписки. Ограничения также затронули 38 сервисов для операций с криптовалютами и семь компаний, которые, по мнению ЕС, обеспечивают криптоинфраструктуру; источник отмечает, что это может затруднить оплату платных планов Claude, ChatGPT и других сервисов.",
+      "url": "https://www.cnews.ru/news/top/2026-12-18_pod_sanktsii_es_popali_populyarnye",
+      "source": "CNews",
+      "published": "2026-12-18T12:43:00+00:00",
+      "category": "ru"
+    },
+    {
+      "id": "b0c1b83afdef58e82f8d",
+      "title": "MWS направит 500 млн рублей на развитие ИИ-проектов",
+      "summary": "МТС Web Services (MWS), входящая в ПАО «МТС», запустила программу MWS AI Radar для стартапов и технологических компаний: она призвана помочь разработчикам ИИ-продуктов найти заказчиков и выйти на корпоративный рынок. Компания планирует направить на развитие проектов 500 млн рублей; заявки принимаются на сайте программы до 31 января 2027 года.",
+      "url": "https://www.computerra.ru/381638/mts-web-services-zapuskaet-programmu-razvitiya-ii-produktov-s-byudzhetom-500-mln-rublej/",
+      "source": "Компьютерра",
+      "published": "2026-12-18T08:44:18+00:00",
+      "category": "ru"
     },
     {
       "id": "a0575a9127eb9dd7ef65",
@@ -288,15 +324,6 @@
       "category": "ru"
     },
     {
-      "id": "ce96585b3040fcb332a2",
-      "title": "Sourcecraft стала доступна в формате on-premises",
-      "summary": "Yandex B2B Tech открыла доступ к платформе Sourcecraft по модели on-premises. Компания также обновила сервис для создания сайтов и веб-приложений; подробности изменений в источнике не указаны.",
-      "url": "https://www.cnews.ru/news/line/2026-12-17_yandex_b2b_tech_rasshirila_vozmozhnosti",
-      "source": "CNews",
-      "published": "2026-12-17T11:36:00+00:00",
-      "category": "ru"
-    },
-    {
       "id": "436c2d87a0822b0e5dbb",
       "title": "IKEA Alsulaiman представила пуховик Storage Jacket с системой внутренних отделений",
       "summary": "Куртку разработали IKEA Alsulaiman, работающая в Саудовской Аравии и Бахрейне, и лондонское агентство Droga5. В подкладке Storage Jacket предусмотрены внутренние отделения, а среди фирменных деталей — пуллер молнии в форме шестигранного ключа и ручки, напоминающие ремешки сумок FRAKTA; модель создал парижский модельер Жиль Аскен.",
@@ -312,6 +339,15 @@
       "url": "https://www.sostav.ru/publication/avito-reklama-dobavila-instrumenty-dlya-nastrojki-kampanij-po-dejstviyam-na-sajtakh-89561.html",
       "source": "Sostav",
       "published": "2026-12-17T08:30:00+00:00",
+      "category": "marketing"
+    },
+    {
+      "id": "59f21ada479c5ebd880f",
+      "title": "В «Алисе AI для бизнеса» появились режимы маркетолога, юриста и бухгалтера",
+      "summary": "В «Алисе AI для бизнеса» добавили специализированные режимы маркетолога, юриста и бухгалтера. Подробности об их возможностях и доступности в источнике не указаны.",
+      "url": "https://www.sostav.ru/publication/v-alise-ai-dlya-biznesa-poyavilsya-rezhim-marketologa-89558.html",
+      "source": "Sostav",
+      "published": "2026-12-17T08:00:00+00:00",
       "category": "marketing"
     },
     {
@@ -366,24 +402,6 @@
       "url": "https://chicago.suntimes.com/education/2026/12/16/google-must-allow-chicago-schools-and-other-districts-to-use-search-without-ai-under-new-settlement",
       "source": "chicago.suntimes.com",
       "published": "2026-12-16T21:15:00+00:00",
-      "category": "us"
-    },
-    {
-      "id": "fbae1bb278ce51c48b0b",
-      "title": "Прокуроры четырёх штатов США намерены применять действующие законы к разработке передового ИИ",
-      "summary": "Четыре генеральных прокурора штатов США заявили, что намерены использовать действующие нормы о халатности, общественном вреде и другие законы, чтобы остановить потенциально опасную разработку передового ИИ. Они не хотят ждать принятия новых законов о безопасности.",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch · AI",
-      "published": "2026-12-16T20:48:54+00:00",
-      "category": "us"
-    },
-    {
-      "id": "6528625d02bb77b8e0d5",
-      "title": "Meta закупила почти 2,4 млн книг для проекта Vellum",
-      "summary": "Согласно внутренним документам Meta, обнародованным в судебном разбирательстве с писателями, к октябрю 2025 года компания закупила почти 2,4 млн книг для проекта Vellum и оцифровала больше половины. В рамках проекта планировалось отсканировать около 20 млн книг; документы связывают выбор этого подхода со спорами об авторских правах. Часть томов компания собиралась сканировать совместно с библиотеками, не уничтожая оригиналы.",
-      "url": "https://www.theregister.com/files/2026/12/14/vellum-slide-deck.pdf#page=8",
-      "source": "hiaimedia",
-      "published": "2026-12-16T20:06:24+00:00",
       "category": "us"
     },
     {
@@ -495,22 +513,13 @@
       "category": "models"
     },
     {
-      "id": "96e93181cf895db75f24",
-      "title": "Meta открыла разработчикам модель голосовых взаимодействий Muse",
-      "summary": "Модель, которая обеспечивает голосовые взаимодействия Muse, теперь доступна разработчикам для использования в приложениях. Источник не уточняет условия доступа и поддерживаемые платформы.",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch · AI",
-      "published": "2026-12-17T18:00:31+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "74dc0f134608008568da",
-      "title": "«Яндекс» добавил в «Алису AI» для бизнеса режим маркетолога",
-      "summary": "В вечерний дайджест AdIndex также вошли новости о рекламе, инфлюенс-маркетинге и инструментах Meta для создания видео и изображений. Подробности о режиме маркетолога в источнике не приводятся.",
-      "url": "https://adindex.ru/news/right/2026/12/17/352230.phtml",
-      "source": "adindex",
-      "published": "2026-12-17T16:01:01+00:00",
-      "category": "marketing"
+      "id": "ce96585b3040fcb332a2",
+      "title": "Sourcecraft стала доступна в формате on-premises",
+      "summary": "Yandex B2B Tech открыла доступ к платформе Sourcecraft по модели on-premises. Компания также обновила сервис для создания сайтов и веб-приложений; подробности изменений в источнике не указаны.",
+      "url": "https://www.cnews.ru/news/line/2026-12-17_yandex_b2b_tech_rasshirila_vozmozhnosti",
+      "source": "CNews",
+      "published": "2026-12-17T11:36:00+00:00",
+      "category": "ru"
     },
     {
       "id": "5679657a853145c16173",
@@ -522,13 +531,40 @@
       "category": "marketing"
     },
     {
-      "id": "59f21ada479c5ebd880f",
-      "title": "В «Алисе AI для бизнеса» появились режимы маркетолога, юриста и бухгалтера",
-      "summary": "«Алиса AI для бизнеса» получила три специализированных режима: маркетолога, юриста и бухгалтера. Подробности о возможностях и доступности режимов в источнике не указаны.",
-      "url": "https://www.sostav.ru/publication/v-alise-ai-dlya-biznesa-poyavilsya-rezhim-marketologa-89558.html",
-      "source": "Sostav",
-      "published": "2026-12-17T08:00:00+00:00",
-      "category": "marketing"
+      "id": "fbae1bb278ce51c48b0b",
+      "title": "Прокуроры четырёх штатов США намерены применять действующие законы к разработке передового ИИ",
+      "summary": "Четыре генеральных прокурора штатов США заявили, что намерены использовать действующие нормы о халатности, общественном вреде и другие законы, чтобы остановить потенциально опасную разработку передового ИИ. Они не хотят ждать принятия новых законов о безопасности.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-16T20:48:54+00:00",
+      "category": "us"
+    },
+    {
+      "id": "0ad3c50397eced315972",
+      "title": "Muse на AI-очках Meta в США получит новые функции",
+      "summary": "Обновление для AI-очков Meta в США позволит пользователям Muse обращаться к подключённым приложениям и сервисам, продолжать диалоги на разных устройствах и задавать собственное слово активации.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-16T20:38:07+00:00",
+      "category": "us"
+    },
+    {
+      "id": "82c960500bae17b2a702",
+      "title": "Google представила Gemini Live 1 и Gemini Live Duplex 1",
+      "summary": "Gemini Live 1 предназначена для производственных голосовых агентов и доступна в Google AI Studio и Gemini API. Gemini Live Duplex 1 поддерживает двустороннее мультимодальное взаимодействие; попробовать её можно в Google AI Studio, а создавать приложения — через Live Interactions API по WebRTC и WebSocket.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google · Gemini Models",
+      "published": "2026-12-16T20:07:25+00:00",
+      "category": "models"
+    },
+    {
+      "id": "6528625d02bb77b8e0d5",
+      "title": "Meta закупила почти 2,4 млн книг для проекта Vellum",
+      "summary": "Согласно внутренним документам Meta, обнародованным в судебном разбирательстве с писателями, к октябрю 2025 года компания закупила почти 2,4 млн книг для проекта Vellum и оцифровала больше половины. В рамках проекта планировалось отсканировать около 20 млн книг; документы связывают выбор этого подхода со спорами об авторских правах. Часть томов компания собиралась сканировать совместно с библиотеками, не уничтожая оригиналы.",
+      "url": "https://www.theregister.com/files/2026/12/14/vellum-slide-deck.pdf#page=8",
+      "source": "hiaimedia",
+      "published": "2026-12-16T20:06:24+00:00",
+      "category": "us"
     },
     {
       "id": "a34afa437a6d9b46b67b",
