@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "generated": "2026-12-19T02:44:38.754169+00:00",
+  "generated": "2026-12-19T04:29:37.537011+00:00",
   "brief": [
     "a6e5a764e5dc6f4a235d",
     "3989a83618124f0d54a2"
@@ -9,8 +9,8 @@
   "items": [
     {
       "id": "a6e5a764e5dc6f4a235d",
-      "title": "Голосовое управление Skydive появилось в ChatGPT для Windows",
-      "summary": "OpenAI объявила о запуске Skydive в настольном приложении ChatGPT для Windows: функция позволяет управлять действиями на компьютере голосом. До 2 января подписчики ChatGPT Plus и Business Standard могут бесплатно пользоваться Skydive один час в неделю; ранее доступ был у пользователей Pro и Business Premium.",
+      "title": "Skydive стало доступно в приложении ChatGPT для Windows",
+      "summary": "OpenAI добавила режим голосового управления компьютером Skydive в настольное приложение ChatGPT для Windows. До 2 января подписчики ChatGPT Plus и Business Standard могут бесплатно пользоваться функцией один час в неделю.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "source": "The Verge · AI",
       "published": "2026-12-18T23:04:08+00:00",
