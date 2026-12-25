@@ -1,6 +1,6 @@
 {
   "day": "2026-12-26",
-  "generated": "2026-12-25T22:13:30.260468+00:00",
+  "generated": "2026-12-25T23:44:39.003887+00:00",
   "brief": [],
   "mode": "horizon",
   "items": [
@@ -257,24 +257,6 @@
       "category": "models"
     },
     {
-      "id": "687efc8395b1095c3c6d",
-      "title": "ComfyUI v0.50.0 добавил поддержку Kandinsky ImageSR 2.0 и DFlash для Qwen",
-      "summary": "В выпущенной версии ComfyUI v0.50.0 появилась поддержка Kandinsky ImageSR 2.0 и декодирования DFlash M8/M16 для Qwen. Также обновлены шаблоны рабочих процессов и добавлены новые узлы, в том числе для передачи аудиокодов ACE Music в Yue2.",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
-      "source": "github.com",
-      "published": "2026-12-23T23:44:35+00:00",
-      "category": "practice"
-    },
-    {
-      "id": "e9de73f7f78de2081870",
-      "title": "Сэм Альтман предложил создать федеральное ведомство по безопасности ИИ",
-      "summary": "По данным TechCrunch, глава OpenAI Сэм Альтман предложил создать новое федеральное ведомство для надзора за безопасностью ИИ. В публикации на X он написал: «Модели теперь умнее людей в некоторых важных отношениях» и заявил, что безопасность ИИ требует внимания федерального правительства США.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch · AI",
-      "published": "2026-12-23T22:19:38+00:00",
-      "category": "us"
-    },
-    {
       "id": "36396b81a54391664b2f",
       "title": "Автор собрал каталог MCP-серверов для 158 российских сервисов",
       "summary": "Автор сообщает, что нашёл 2 542 записи и удалил примерно каждую третью. В статье он разбирает ошибки поиска и проверки MCP-серверов; среди примеров — ошибочно попавшая в раздел ФНС документация библиотеки date-fns.",
@@ -309,6 +291,24 @@
       "source": "Хабр · Искусственный интеллект",
       "published": "2026-12-24T12:57:09+00:00",
       "category": "practice"
+    },
+    {
+      "id": "b2ed92a0b352b2962db7",
+      "title": "В Steam появилась сатирическая игра VibeDev Simulator о вайбкодинге",
+      "summary": "В VibeDev Simulator игроку предстоит изображать геймдев-разработчика: клонировать игры, обещать игрокам обновления, тратить деньги на токены и пытаться не разориться. По описанию источника, в игре есть рейтинг «нейрослопа» и возможность погубить игровой маркетплейс; разработчик заявляет, что создал симулятор без ИИ.",
+      "url": "https://store.steampowered.com/app/5601600/VibeDev_Simulator/",
+      "source": "neuraldvig",
+      "published": "2026-12-24T11:50:18+00:00",
+      "category": "humor"
+    },
+    {
+      "id": "fd9eeb21f7a3e12f1fad",
+      "title": "Хуанг заявил о планах Nvidia разрабатывать передовые ИИ-модели",
+      "summary": "Глава Nvidia Дженсен Хуанг заявил, что компания намерена стать разработчиком передовых ИИ-моделей. По его словам, Nemotron-4 должна приблизить Nvidia к лидерам рынка; конкретные сроки и возможности в предоставленных материалах не указаны.",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "vectorwire.ai",
+      "published": "2026-12-24T11:33:09+00:00",
+      "category": "models"
     },
     {
       "id": "c5338913bdaaf5037c2b",
@@ -363,6 +363,15 @@
       "source": "Sostav",
       "published": "2026-12-24T08:20:00+00:00",
       "category": "marketing"
+    },
+    {
+      "id": "f46febfc29e20fc7debb",
+      "title": "Samsung переводит доступ к API SmartThings за платную подписку",
+      "summary": "В сообщении сообщества SmartThings говорится, что доступ к API SmartThings станет платным; это может затронуть интеграцию с Home Assistant. Подробности изменения в предоставленных материалах отсутствуют.",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "source": "community.smartthings.com",
+      "published": "2026-12-24T08:12:25+00:00",
+      "category": "practice"
     },
     {
       "id": "7ab82883ff3f337bae99",
@@ -491,24 +500,6 @@
       "category": "us"
     },
     {
-      "id": "b2ed92a0b352b2962db7",
-      "title": "В Steam появилась сатирическая игра VibeDev Simulator о вайбкодинге",
-      "summary": "В VibeDev Simulator игроку предстоит изображать разработчика, который клонирует чужие игры, обещает игрокам новинки и тратит деньги на токены, пытаясь не разориться. В игре есть рейтинг «нейрослопа» и возможность разрушить игровой маркетплейс; разработчик заявляет, что создал симулятор без ИИ.",
-      "url": "https://store.steampowered.com/app/5601600/VibeDev_Simulator/",
-      "source": "neuraldvig",
-      "published": "2026-12-24T11:50:18+00:00",
-      "category": "humor"
-    },
-    {
-      "id": "fd9eeb21f7a3e12f1fad",
-      "title": "Хуанг заявил о планах Nvidia разрабатывать передовые ИИ-модели",
-      "summary": "Глава Nvidia Дженсен Хуанг заявил, что компания намерена стать разработчиком передовых ИИ-моделей. По его словам, Nemotron-4 должна приблизить Nvidia к лидерам рынка; конкретные сроки и возможности в предоставленных материалах не указаны.",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "vectorwire.ai",
-      "published": "2026-12-24T11:33:09+00:00",
-      "category": "models"
-    },
-    {
       "id": "c47bc3b84b8a564c276f",
       "title": "GLM-5.4 стала доступна в Yandex AI Studio",
       "summary": "Модель GLM-5.4 доступна в Yandex AI Studio для многошаговых задач разработки и автоматизации бизнес-процессов. По сообщению Yandex, она построена на архитектуре Loop Transformer и дважды проходит задачу, пересматривая промежуточное решение во втором проходе; пользоваться моделями сервиса можно с оплатой по потреблению или по подписке Go с фиксированным месячным лимитом токенов.",
@@ -536,15 +527,6 @@
       "category": "ru"
     },
     {
-      "id": "f46febfc29e20fc7debb",
-      "title": "Samsung переводит доступ к API SmartThings за платную подписку",
-      "summary": "В сообщении сообщества SmartThings говорится, что Samsung переводит доступ к API SmartThings за платную подписку. Это может затронуть интеграции с Home Assistant, однако предоставленные материалы не содержат подробностей об условиях подписки или подтверждения от Samsung.",
-      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "source": "community.smartthings.com",
-      "published": "2026-12-24T08:12:25+00:00",
-      "category": "practice"
-    },
-    {
       "id": "e23f77f3238810b80e9b",
       "title": "ChatGPT и Codex получили генерацию музыки и звуков по описанию",
       "summary": "OpenAI добавила в ChatGPT и Codex создание звуковых эффектов, фоновой атмосферы и инструментальной музыки по текстовому описанию. Модель генерирует аудио с нуля; можно задавать характер звучания и последовательность появления отдельных звуков.",
@@ -552,6 +534,24 @@
       "source": "Компьютерра",
       "published": "2026-12-24T06:57:29+00:00",
       "category": "practice"
+    },
+    {
+      "id": "687efc8395b1095c3c6d",
+      "title": "ComfyUI v0.50.0 добавил поддержку Kandinsky ImageSR 2.0 и DFlash для Qwen",
+      "summary": "В выпущенной версии ComfyUI v0.50.0 появилась поддержка Kandinsky ImageSR 2.0 и декодирования DFlash M8/M16 для Qwen. Также обновлены шаблоны рабочих процессов и добавлены новые узлы, в том числе для передачи аудиокодов ACE Music в Yue2.",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+      "source": "github.com",
+      "published": "2026-12-23T23:44:35+00:00",
+      "category": "practice"
+    },
+    {
+      "id": "e9de73f7f78de2081870",
+      "title": "Сэм Альтман предложил создать федеральное ведомство по безопасности ИИ",
+      "summary": "По данным TechCrunch, глава OpenAI Сэм Альтман предложил создать новое федеральное ведомство для надзора за безопасностью ИИ. В публикации на X он написал: «Модели теперь умнее людей в некоторых важных отношениях» и заявил, что безопасность ИИ требует внимания федерального правительства США.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch · AI",
+      "published": "2026-12-23T22:19:38+00:00",
+      "category": "us"
     },
     {
       "id": "c3bc4665b7c4916577ab",
